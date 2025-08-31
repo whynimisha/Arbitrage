@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+
+# Output artifacts
+out/
+
+# IDE/editor files
+.vscode/
+.idea/

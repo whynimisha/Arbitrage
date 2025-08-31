@@ -1,0 +1,17 @@
+general:
+  cost_bps_roundtrip: 10
+  tz: "Asia/Kolkata"
+
+data:
+  provider: "yfinance"
+  interval: "1d"
+
+pairs:
+  - name: "INFY ADR vs NSE"
+    a: "INFY"
+    b: "INFY.NS"
+    fx: "USDINR=X"
+    start: "2023-01-01"
+    lookback: 60
+    z_entry: 2.0
+    z_exit: 0.5
